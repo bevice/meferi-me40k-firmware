@@ -1,0 +1,16 @@
+partition,offset_bytes,size_bytes,image
+logo,332398592,11534336,logo.img
+md1img_b,822083584,104857600,md1img_b.img
+spmfw_b,926941184,1048576,spmfw_b.img
+scp_b,927989760,1048576,scp_b.img
+sspm_b,929038336,1048576,sspm_b.img
+gz_b,930086912,16777216,gz_b.img
+lk_b,946864128,1048576,lk_b.img
+boot_b,947912704,33554432,boot_b.img
+vendor_boot_b,981467136,67108864,vendor_boot_b.img
+dtbo_b,1048576000,8388608,dtbo_b.img
+tee_b,1056964608,8388608,tee_b.img
+super,1065353216,4294967296,super-slot-b.img
+vbmeta_b,5360320512,8388608,vbmeta_b.img
+vbmeta_system_b,5368709120,8388608,vbmeta_system_b.img
+vbmeta_vendor_b,5377097728,8388608,vbmeta_vendor_b.img

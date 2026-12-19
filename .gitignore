@@ -1,0 +1,5 @@
+# Binary images belong in release assets.
+*.img
+*.bin
+*.7z
+*.7z.*

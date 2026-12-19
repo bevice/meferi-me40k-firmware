@@ -1,0 +1,142 @@
+{
+  "privacy_scan": {
+    "tested_identifier_types": [
+      "BT_Addr MAC address",
+      "GPT unique GUID",
+      "ME_ID",
+      "SOC_ID",
+      "WIFI MAC address",
+      "device serial",
+      "eMMC CID",
+      "user-installed xwh app"
+    ],
+    "tested_pattern_count": 359,
+    "findings": [],
+    "files": [
+      {
+        "file": "boot_b.img",
+        "bytes": 33554432,
+        "sha256": "2b6996b8c5eb79677df7083dc84b60356dbcca3f362df229474f0da54e4d41fc"
+      },
+      {
+        "file": "dtbo_b.img",
+        "bytes": 8388608,
+        "sha256": "a0f5392ab6336148db16b79055594b05f4a938e14fa646b57cd583e903536eaf"
+      },
+      {
+        "file": "gz_b.img",
+        "bytes": 16777216,
+        "sha256": "753e840ff33dd7ddb16158a4e51fd5616f07c91cc0e45074125b91e30590f60f"
+      },
+      {
+        "file": "lk_b.img",
+        "bytes": 1048576,
+        "sha256": "079309230e206aad1968b9d6368c6d0da9dfee87b5adfccb3704b41d145d1f9c"
+      },
+      {
+        "file": "logo.img",
+        "bytes": 11534336,
+        "sha256": "3a0e0bd9c3a003c77086ae1991a8b12ff68f41099a1bc651dfb52ddf66dc8693"
+      },
+      {
+        "file": "md1img_b.img",
+        "bytes": 104857600,
+        "sha256": "a43c29d3700c880d4a5ae321d945c75262c6a9b5e8ecb57a2f5a81e4cdb402c6"
+      },
+      {
+        "file": "scp_b.img",
+        "bytes": 1048576,
+        "sha256": "4882dea98048f8636d9d88e886e2ddd6340ac77fa848c2b697d2b88f2c395c87"
+      },
+      {
+        "file": "spmfw_b.img",
+        "bytes": 1048576,
+        "sha256": "7bb3f56baf17070626af59bb2e0965c97ffdf99925a736b5ff9f03b495ab1ab2"
+      },
+      {
+        "file": "sspm_b.img",
+        "bytes": 1048576,
+        "sha256": "e51561528c66859c31c34196873e35efadc0b18a680de0bc64c9f86652586954"
+      },
+      {
+        "file": "super-slot-b.img",
+        "bytes": 4294967296,
+        "sha256": "3e9206897f071dc9fa51ee8c949576b97edfebefc2ab9f6414130a7fec96dc7d"
+      },
+      {
+        "file": "tee_b.img",
+        "bytes": 8388608,
+        "sha256": "2a1b5ed02e7c90a9d0af28668438cda3b9869115247a60a850276c6187c34aad"
+      },
+      {
+        "file": "vbmeta_b.img",
+        "bytes": 8388608,
+        "sha256": "fbdb8aac2bef1563432fb7bba23faa63275d08a965fdaa1a6f31c8e150b98176"
+      },
+      {
+        "file": "vbmeta_system_b.img",
+        "bytes": 8388608,
+        "sha256": "63b13f8e4723253c946054bd40758a4d2156f681e775e8d0d45c6788fda717c2"
+      },
+      {
+        "file": "vbmeta_vendor_b.img",
+        "bytes": 8388608,
+        "sha256": "674e0c6d71c1fe5a02adad973b21dee6f8dc1ad61b2126fc9f481c875904c1c8"
+      },
+      {
+        "file": "vendor_boot_b.img",
+        "bytes": 67108864,
+        "sha256": "3b6a07d0d404fab4e23b6d34bc6696a6a312dd92821332385e5af7c01c421351"
+      }
+    ],
+    "known_identifier_values_in_report": false
+  },
+  "super_verification": {
+    "logical_partitions": [
+      {
+        "partition": "product_b",
+        "bytes": 1931051008,
+        "sha256": "4835f49a6af59f0d0ff341452b8eb3aa46186dab8074eaa735c6f8d50992f2bc"
+      },
+      {
+        "partition": "system_b",
+        "bytes": 1509466112,
+        "sha256": "e7ff5f4b877885cbae5ca9b4e698e8aaf2310be3ff5b711cc333b29cd9a68a86"
+      },
+      {
+        "partition": "vendor_b",
+        "bytes": 381857792,
+        "sha256": "71feaed366cb3a6bc03891cd7259b8a838f0ea812e662fd77bd3fe4eef1530e7"
+      }
+    ],
+    "active_slot": "b",
+    "retained_ranges_verified_byte_identical": true,
+    "all_other_bytes_zero": true,
+    "zeroed_outside_retained_ranges": 472587504,
+    "super_size": 4294967296
+  },
+  "avb_verified": [
+    "boot_b",
+    "dtbo_b",
+    "vbmeta_b",
+    "vbmeta_system_b",
+    "vbmeta_vendor_b",
+    "product_b",
+    "system_b",
+    "vendor_b"
+  ],
+  "boot_b_two_independent_reads_match": true,
+  "archive_extracted_file_hashes_match": true,
+  "release_assets": [
+    {
+      "file": "boot_b.img",
+      "bytes": 33554432,
+      "sha256": "2b6996b8c5eb79677df7083dc84b60356dbcca3f362df229474f0da54e4d41fc"
+    },
+    {
+      "file": "ME40K-ULTRALITE-MT6765-ME40K_EN_RU_V01_M1_H03_25122611-slot-b.7z",
+      "bytes": 1502694778,
+      "sha256": "ca92c4b38b4e68f5d0995f55605cdeac2a5554230f23488a59250c285b81a234"
+    }
+  ]
+}
